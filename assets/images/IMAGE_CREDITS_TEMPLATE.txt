@@ -1,0 +1,11 @@
+IMAGE CREDITS REGISTER
+For every image you add, record:
+- Filename:
+- Destination/subject shown:
+- Creator/photographer:
+- Original source URL:
+- Licence and permission:
+- Date accessed:
+- Alt text checked:
+
+Do not publish an image unless its usage rights and subject are clear.

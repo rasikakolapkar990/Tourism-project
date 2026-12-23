@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore Destinations | Explore Maharashtra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/responsive.css">
+<script src="js/main.js" defer></script><script src="js/data/destinations-data.js" defer></script><script src="js/destinations.js" defer></script>
+</head><body><header id="site-header"></header><main id="main-content">
+<section class="page-hero"><div class="container"><p class="eyebrow">EXPLORE THE REGION</p><h1>Find Your Next Adventure</h1><p>Discover landscapes, waterfalls, forts and heritage places around Akole.</p></div></section>
+<section class="section container"><div class="section-heading"><p class="eyebrow">THE DESTINATION COLLECTION</p><h2>Explore <em>Destinations.</em></h2><p>Search by name or choose an experience.</p></div>
+<div class="search-box"><label class="sr-only" for="destinationSearch">Search destinations</label><input id="destinationSearch" type="search" placeholder="Search destinations..."></div>
+<div class="filter-buttons" aria-label="Filter destinations">
+<button class="filter-btn active" data-category="all">All</button><button class="filter-btn" data-category="nature">Nature</button><button class="filter-btn" data-category="waterfall">Waterfalls</button><button class="filter-btn" data-category="heritage">Heritage</button><button class="filter-btn" data-category="adventure">Adventure</button>
+</div><p id="resultCount" class="result-count" aria-live="polite">Loading destinations...</p><div id="destinationGrid" class="destination-grid"></div><p id="noResults" class="empty-state" hidden>No destinations found. Try another search.</p>
+</section></main><footer id="site-footer"></footer></body></html>
