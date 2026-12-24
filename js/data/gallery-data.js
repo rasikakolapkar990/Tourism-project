@@ -7,7 +7,7 @@ window.galleryItems = [
     },
     {
         title: "Randha Waterfall",
-        file: "assets/images/randha-waterfall.jpg",
+        file: "assets/images/Randha-waterfall.jpg",
         alt: "Randha waterfall landscape"
     },
     {
